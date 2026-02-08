@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Result Card</title>
+
+<style>
+  body{
+    background:#f1f5f9;
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+  }
+
+  .result-card{
+    background:#ffffff;
+    width:500px;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    padding:20px;
+  }
+
+  h2{
+    text-align:center;
+    color:#2563eb;
+    margin-bottom:10px;
+  }
+
+  .info{
+    margin-bottom:15px;
+    font-weight:bold;
+  }
+
+  table{
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:15px;
+  }
+
+  th, td{
+    border:1px solid #cbd5e1;
+    padding:8px;
+    text-align:center;
+  }
+
+  th{
+    background:#2563eb;
+    color:#fff;
+  }
+
+  .summary{
+    font-weight:bold;
+    margin-top:10px;
+  }
+
+  .grade{
+    color:#16a34a;
+    font-size:18px;
+  }
+</style>
+</head>
+
+<body>
+
+<div class="result-card">
+  <h2>STUDENT RESULT CARD</h2>
+
+  <div class="info">
+    Name: ERAJ AASHIR <br>
+    Class: Intermediate <br>
+    Roll No: 1023
+  </div>
+
+  <table>
+    <tr>
+      <th>Subject</th>
+      <th>Marks</th>
+      <th>Total</th>
+    </tr>
+    <tr><td>English</td><td>85</td><td>100</td></tr>
+    <tr><td>Mathematics</td><td>90</td><td>100</td></tr>
+    <tr><td>Physics</td><td>88</td><td>100</td></tr>
+    <tr><td>Chemistry</td><td>82</td><td>100</td></tr>
+    <tr><td>Biology</td><td>86</td><td>100</td></tr>
+    <tr><td>Computer</td><td>92</td><td>100</td></tr>
+    <tr><td>Urdu</td><td>89</td><td>100</td></tr>
+  </table>
+
+  <div class="summary">
+    Total Marks: 700 <br>
+    Obtained Marks: 612 <br>
+    Percentage: 87.43% <br>
+    Grade: <span class="grade">A+</span>
+  </div>
+</div>
+
+</body>
+</html>
+
